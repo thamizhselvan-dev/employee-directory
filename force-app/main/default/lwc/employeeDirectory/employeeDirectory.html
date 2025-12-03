@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Employee Directory">
+        <div class="container">
+            <template for:each={employees} for:item="emp">
+                <div key={emp.id} class="employee-card">
+                    <p class="name">{emp.name}</p>
+                    <p class="role">{emp.role}</p>
+                    <p class="email">{emp.email}</p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
